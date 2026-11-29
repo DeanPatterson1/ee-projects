@@ -15,5 +15,3 @@ Nothing is listed as finished until it has been built and measured.
 
 ## Elsewhere
 - ModVision, a live browser-based 3D car configurator: https://modvision3d.com
-- Valora3D: https://github.com/DeanPatterson1/valora3d
-- TheScoopSense: https://github.com/DeanPatterson1/scoop-sense
